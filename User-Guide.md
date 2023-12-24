@@ -1,11 +1,10 @@
 # Main Features 
 
-- Guest Alerts
-   - Get alerts when a new player enters a house
-   - Get alerts when a player leaves a house 
-   - Get alerts when a player re-enters a house, including the amount of entries from that player 
-   - Get alerts when players are already in a house you enter 
-   - Alerts in both sound and text chat 
+- Chat and Sound alerts for: 
+   - A new player enters a house
+   - A player leaves a house 
+   - A player re-enters a house, including the amount of entries from that player 
+   - Players are already in a house you enter 
 - Current known status of guests is presented on a guest tab 
 - Sort guests on the guest tab 
 - Download json or csv reports for the guest list 
