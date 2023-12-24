@@ -59,6 +59,8 @@ If you are inside a venue, the button at the top of the tab will allow you to co
 
 ## Webserver Tab 
 
+The webserver tab is used to send the guest log in real time to a web service. This is mainly for developer/integration services. If you are a casual user, you can safely ignore. 
+
 ![image](https://github.com/Jrogo7/VenueManager/assets/153867752/0115da95-dc31-4e46-a10d-1c20295007b5)
 
 
