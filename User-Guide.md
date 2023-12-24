@@ -14,6 +14,22 @@
 
 ## Guests Tab
 
+The Guests tab provides a list of current and previous visitors in the current house you are in. This list will only clear when manually done with the `Clear Guest List` button. 
+
+List list has two viewing modes. Simple (default) and advanced. When in simple mode only `Latest Entry` and `Name` are displayed. While in Advanced mode `Latest Entry`, `Name`, `Entries`, `First Seen`, `Last Seen` and `World` are provided. All of these columns allow sorting. 
+Guests on the list will change in color based on the number of times they have entered in this session, starting at light yellow and changing to red. Users will be slightly grayed out on the list if they are no longer in the venue. Friends on the list will have blue names. 
+
+The guest list can be downloaded in Json and Csv formats if desired. 
+
+Value Details: 
+
+* `Latest Entry` : Most recent time the guest has entered the house
+* `Name` : Full username of the guest
+* `Entries` : Total number of times the guest has entered the house 
+* `First Seen` : Timestamp of the first time the guest has been seen in the house
+* `Last Seen` : Timestamp of the most recent time the guest has been seen in the house
+* `World` : World that the guest is from 
+
 ![venue manager screenshot 1](https://github.com/Jrogo7/VenueManager/assets/153867752/c9244d6a-80b6-4ac1-a9b6-ef0901a3da9a)
 
 ### A note on accuracy 
