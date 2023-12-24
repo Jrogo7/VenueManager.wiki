@@ -38,6 +38,8 @@ The visitor count reported on the  Guests tab is only the total number of player
 
 ## Guest Logs Tab
 
+The Guest Logs tab provides all the same functionality as the Guests tab, except for the fact that you can view logs for other venues you have been to that you have saved. 
+
 ![image](https://github.com/Jrogo7/VenueManager/assets/153867752/168246ba-4159-4277-a33d-4b79ba78ab85)
  
 ![image](https://github.com/Jrogo7/VenueManager/assets/153867752/8f76f884-2bd4-429b-8eb6-ec4c25697202)
@@ -45,12 +47,15 @@ The visitor count reported on the  Guests tab is only the total number of player
 
 ## Venue Tab 
 
+The Venue tab allows you to save the current venue (house) you are at to a list of saved venues. You can give the venue any name you would like and can use the table to sort the venues. On the left side of the table is a copy button that can be used to cope and share the address of any venue. On the right side is a delete button that can be used to remove a venue from the list. 
+
+If you are inside a venue, the button at the top of the tab will allow you to copy the current address to share. 
+
 ![venue manager screenshot 2](https://github.com/Jrogo7/VenueManager/assets/153867752/ab3a0e35-bab4-4516-98cd-cf669ff89a16)
 
 ## Settings Tab 
 
 ![image](https://github.com/Jrogo7/VenueManager/assets/153867752/96baed30-1efc-4180-b2b4-da61ee3219b2)
-
 
 ## Webserver Tab 
 
