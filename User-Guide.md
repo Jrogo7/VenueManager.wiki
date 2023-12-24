@@ -5,13 +5,11 @@
    - A player leaves a house 
    - A player re-enters a house, including the amount of entries from that player 
    - Players are already in a house you enter 
-- Current known status of guests is presented on a guest tab 
-- Sort guests on the guest tab 
+- Guests tab that shows current status of guests in the venue
 - Download json or csv reports for the guest list 
-- View guest lists for other houses you have visited previously (must be a saved veunue) 
-- Save Venues (houses) you have been in
-- Copy the address for saved venues 
-- Copy the address for the house you are currently in
+- View guest lists for saved venues you have visited
+- A user created list of saved Venues 
+- Ability to copy the address for the venue you are in and ones that are saved 
 - Settings to customize most if not all of these features
 
 ## Guests Tab
