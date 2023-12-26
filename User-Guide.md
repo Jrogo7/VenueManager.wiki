@@ -30,7 +30,7 @@ Value Details:
 * `Last Seen` : Timestamp of the most recent time the guest has been seen in the house
 * `World` : World that the guest is from 
 
-![venue manager screenshot 1](https://github.com/Jrogo7/VenueManager/assets/153867752/c9244d6a-80b6-4ac1-a9b6-ef0901a3da9a)
+![image](https://github.com/Jrogo7/VenueManager/assets/153867752/f49d8f04-39b2-4fc5-acaf-6b218c1c2b7d)
 
 ### A note on accuracy 
 
