@@ -32,6 +32,12 @@ Value Details:
 
 ![image](https://github.com/Jrogo7/VenueManager/assets/153867752/f49d8f04-39b2-4fc5-acaf-6b218c1c2b7d)
 
+### Tracking outdoor events 
+
+Outdoor events can also be tracked by clicking `Track outdoor event?` when not inside a house. Outdoor events don't save between crashes, resets, or changing zones. Also there is no way to guarantee all players on this list are actually at the event and not just inside the zone doing other things. 
+
+![image](https://github.com/Jrogo7/VenueManager/assets/153867752/407aa315-6c67-4a9e-90aa-10d5b195c4e6)
+
 ### A note on accuracy 
 
 The visitor count reported on the  Guests tab is only the total number of players visible to the current users client. This usually caps at around 100. But some houses can have more guests than this. So around this cap, we cannot guarantee an accurate guest total count inside the house based on one client alone. 
